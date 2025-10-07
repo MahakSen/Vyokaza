@@ -1,9 +1,9 @@
-# 🌸 Vyokaza — Meesho App Redesign by Mahak Sen
+# 🌸 Vyokaza — E-Commerce App Design by Mahak Sen
 
-> “Redesigning experiences, not just interfaces.”  
+> “Designing experiences, not just interfaces.”  
 
-Welcome to **Vyokaza**, my creative reimagination of the **Meesho mobile app** — redesigned with a focus on **clarity, engagement, and visual storytelling**.  
-This project includes **25+ custom screens**, crafted to make shopping feel effortless and delightful. 🛍️✨
+Welcome to **Vyokaza**, my **original e-commerce mobile app design** — focused on **clarity, engagement, and visual storytelling**.  
+This project includes **25+ custom screens**, crafted to make shopping feel effortless, intuitive, and visually appealing. 🛍️✨
 
 ---
 
@@ -16,18 +16,17 @@ This project includes **25+ custom screens**, crafted to make shopping feel effo
 ## 💡 Concept & Vision  
 
 The goal behind Vyokaza was simple:  
-to **simplify navigation**, **elevate aesthetics**, and **make user interaction more intuitive**.  
-I focused on bringing a **modern UI flow** with a personalized feel — where every click feels natural and engaging.  
+to **create a smooth and intuitive user experience**, **highlight key features and categories**, and **make digital shopping visually engaging**.  
+Every screen is designed with a **mobile-first approach** and **user-centered thinking**.
 
 ---
 
 ## 🧭 Key Highlights  
 
-✨ **Mobile-first design:** crafted for smooth usability on any screen  
-🎯 **Enhanced visual hierarchy:** ensures clean, focused attention  
-🖌️ **Fresh color palette:** balancing vibrance with elegance  
-🛒 **Improved navigation:** helping users find their favorites faster  
-💬 **Micro-interaction ready:** designed to feel dynamic and alive  
+✨ **Mobile-first design:** smooth usability on any screen  
+🎯 **Visual hierarchy:** clean layout and easy navigation  
+🖌️ **Fresh color palette & typography:** balanced for readability and appeal  
+🛒 **Interactive UI elements:** designed to feel dynamic and engaging  
 
 ---
 
@@ -35,20 +34,20 @@ I focused on bringing a **modern UI flow** with a personalized feel — where ev
 
 | Screen | Description |
 |--------|--------------|
-| 🏠 Home | Fresh layout for product discovery |
+| 🏠 Home | Clean and intuitive product discovery |
 | 🧢 Categories | Men, Women, Kids, Electronics, Books |
 | 💥 Offers | Highlighting trending and discounted items |
-| 💖 Wishlist | Personalized space for favorites |
-| 🛍️ Cart & Filters | Clean, intuitive checkout flow |
-| 👤 Profile | Minimal & friendly user profile layout |
+| 💖 Wishlist | Personalized favorites space |
+| 🛍️ Cart & Filters | Simplified checkout flow |
+| 👤 Profile | Minimal, user-friendly profile layout |
 
 ---
 
 ## 🧩 Design Tools  
 
-- **Figma** – for prototyping & auto layout  
-- **Illustrator** – for custom icons & shapes  
-- **Google Fonts** – for accessible typography  
+- **Figma** – prototyping & auto layout  
+- **Illustrator** – custom icons & shapes  
+- **Google Fonts** – accessible typography  
 
 ---
 
@@ -56,7 +55,7 @@ I focused on bringing a **modern UI flow** with a personalized feel — where ev
 
 **Mahak Sen**  
 💼 *UI/UX Designer | UI Developer*  
-🎨 Passionate about creating human-centered digital experiences  
+🎨 Passionate about crafting **user-centered digital experiences**  
 
 ---
 
